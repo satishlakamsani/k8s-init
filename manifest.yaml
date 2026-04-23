@@ -39,7 +39,7 @@ spec:
         volumeMounts:
         - name: mysql-secret
           mountPath: /secrets
-    spec:
+    
       containers:
       - name: mysql
         image: satishlakamsani/mysql:1.0.0
@@ -48,4 +48,4 @@ spec:
           mountPath: /secrets
       volumes:
       - name: mysql-secret
-        emptydir: {}
+        emptyDir: {}
